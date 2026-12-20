@@ -1,7 +1,7 @@
 ---
 name: pelican-era-film
 description: "鹈鹕时代技能用《鹈鹕测试》的 20 种时代画风制作新动作动画。根据动作描述编写角色、道具和时间轴，用所选画风绘制。支持离线 HTML、同一动作停帧换画风、PNG 与静音 MP4。适用于唐代白描、木版浮世绘、爪哇皮影、像素、示波器等题材迁移及原片复现。"
-license: MIT
+license: LicenseRef-MITNC-1.0
 metadata:
   version: "2.0.1"
   upstream_commit: "59c8ca2657ce5b2cf067969b5bda19d6609af8ac"

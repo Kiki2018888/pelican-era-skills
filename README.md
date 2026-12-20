@@ -35,4 +35,10 @@ node scripts/style-scene.mjs build --scene examples/paper-boat.js --style 浮世
 
 ## 原作与许可
 
-20 种时代画风的顺序和部分画笔算法来自 Elbert 的《鹈鹕测试》（Pelican Test，MIT）。原片描绘一只骑自行车的鹈鹕。鹈鹕时代技能把这些画法用到新的角色和动作上，并提供场景接口、播放器和导出工具。[原作仓库](https://github.com/orbitoo/pelican-test) · [采用的原作版本](https://github.com/orbitoo/pelican-test/tree/59c8ca2657ce5b2cf067969b5bda19d6609af8ac) · [上游 MIT 许可](references/upstream/LICENSE) · [第三方声明](THIRD_PARTY_NOTICES.md) · [技能包 MIT 许可](LICENSE)
+20 种时代画风的顺序和部分画笔算法来自 Elbert 的《鹈鹕测试》（Pelican Test，MIT）。原片描绘一只骑自行车的鹈鹕。鹈鹕时代技能把这些画法用到新的角色和动作上，并提供场景接口、播放器和导出工具。[原作仓库](https://github.com/orbitoo/pelican-test) · [采用的原作版本](https://github.com/orbitoo/pelican-test/tree/59c8ca2657ce5b2cf067969b5bda19d6609af8ac) · [上游 MIT 许可](references/upstream/LICENSE) · [第三方声明](THIRD_PARTY_NOTICES.md)
+
+技能包中的原创说明、脚本和展示页原创部分采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE) 许可。
+
+该许可不向 Anthropic 及第 2 条列明的其他主体授权。再分发时须保留版权和许可声明，衍生作品也须遵守第 2 条。
+
+《鹈鹕测试》及来自原作的代码保留 Elbert 的 MIT 许可，其他第三方组件和字体保留各自的许可。
